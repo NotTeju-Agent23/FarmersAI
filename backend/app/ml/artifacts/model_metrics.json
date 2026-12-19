@@ -1,0 +1,80 @@
+{
+  "model_type": "RandomForestClassifier (scikit-learn)",
+  "dataset_type": "Synthetic agronomic dataset grounded in FAO-56 water-balance rules",
+  "dataset_disclaimer": "Model is trained on simulated agronomic scenarios (n=3,600), NOT live Indian field-sensor trials. Held-out metrics reflect consistency with FAO-56 irrigation stress heuristics under noise.",
+  "n_samples": 3600,
+  "train_samples": 2880,
+  "test_samples": 720,
+  "class_distribution": {
+    "No": 1775,
+    "Reassess": 759,
+    "Yes": 1066
+  },
+  "held_out_accuracy": 0.7972,
+  "held_out_macro_f1": 0.7679,
+  "feature_names": [
+    "kc",
+    "is_critical_stage",
+    "soil_whc_mm_m",
+    "measured_moisture_pct",
+    "has_measured_moisture",
+    "temp_c",
+    "humidity_pct",
+    "recent_rain_24h_mm",
+    "expected_rain_24h_mm",
+    "et0_mm",
+    "days_since_irrigation"
+  ],
+  "feature_importances": [
+    {
+      "feature": "expected_rain_24h_mm",
+      "importance": 0.1481
+    },
+    {
+      "feature": "days_since_irrigation",
+      "importance": 0.1421
+    },
+    {
+      "feature": "measured_moisture_pct",
+      "importance": 0.1387
+    },
+    {
+      "feature": "recent_rain_24h_mm",
+      "importance": 0.1233
+    },
+    {
+      "feature": "kc",
+      "importance": 0.1114
+    },
+    {
+      "feature": "is_critical_stage",
+      "importance": 0.0993
+    },
+    {
+      "feature": "et0_mm",
+      "importance": 0.0816
+    },
+    {
+      "feature": "temp_c",
+      "importance": 0.0595
+    },
+    {
+      "feature": "humidity_pct",
+      "importance": 0.048
+    },
+    {
+      "feature": "soil_whc_mm_m",
+      "importance": 0.0372
+    },
+    {
+      "feature": "has_measured_moisture",
+      "importance": 0.0108
+    }
+  ],
+  "per_class_f1": {
+    "No": 0.8624,
+    "Reassess": 0.6125,
+    "Yes": 0.8289
+  },
+  "trained_at": "2026-12-19T07:10:38.178396+00:00"
+}
